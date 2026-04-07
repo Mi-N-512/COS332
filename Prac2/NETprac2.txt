@@ -1,0 +1,23 @@
+--- Telnet Appointment App - Setup Instructions ---
+
+1. UNZIPPING THE PROJECT
+------------------------
+Open a terminal and run the following command to extract the files:
+tar -xvzf /path/to/shared/folder/TelnetAppointmentApp.tgz -C ~/Networks332/Prac2/
+
+2. RUNNING THE APPLICATION
+--------------------------
+Navigate to the extracted directory:
+cd ~/Networks332/Prac2/TelnetAppointmentApp
+cd /home/miche/Networks332/Prac2/TelnetAppointmentApp
+
+To run the server (binds to port 23, requires sudo):
+sudo dotnet run
+
+3. GENERATING THE MD5 CHECKSUM
+------------------------------
+To get the checksum for submission, build in Release mode and run md5sum:
+cd ~/Networks332/Prac2/TelnetAppointmentApp
+dotnet build -c Release
+cd bin/Release/net8.0/
+md5sum TelnetAppointmentApp

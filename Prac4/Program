@@ -1,0 +1,33 @@
+using System;
+
+// ============================================================
+//  Program.cs – Entry Point
+//  Wires up Model → Controller → Server and starts listening.
+//
+//  How to run (Linux + VS Code):
+//  ─────────────────────────────
+//  cd /path/to/Prac4
+//  dotnet run
+//  Open Chrome/Firefox → http://127.0.0.1:8080
+//
+//  How to get MD5 digest (for submission):
+//  ─────────────────────────────────────────
+//  dotnet build
+//  md5sum bin/Debug/net8.0/Prac4
+// ============================================================
+class Program
+{
+    // Port 8080 used instead of 80 (Linux reserves ports below 1024)
+    const int PORT = 8080;
+
+    static void Main()
+    {
+        // ── Wire up MVC components ────────────────────────────────────────────
+        AppointmentDatabase  db         = new AppointmentDatabase();
+        AppointmentController controller = new AppointmentController(db);
+        HttpServer            server     = new HttpServer(PORT, controller);
+
+        // ── Start the server (blocks forever – stop with Ctrl+C) ─────────────
+        server.Start();
+    }
+}

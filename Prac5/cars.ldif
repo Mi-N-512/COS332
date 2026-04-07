@@ -1,0 +1,38 @@
+# ── Automobiles organisational unit ─────────────────────────
+dn: ou=Automobiles,dc=nodomain
+objectClass: organizationalUnit
+ou: Automobiles
+
+# ── Car entries ──────────────────────────────────────────────
+# cn         = asset name used to search
+# description = max speed in km/h (the value our client reads)
+
+dn: cn=RUF RK Spyder,ou=Automobiles,dc=nodomain
+objectClass: device
+cn: RUF RK Spyder
+description: 280
+
+dn: cn=RUF RGT,ou=Automobiles,dc=nodomain
+objectClass: device
+cn: RUF RGT
+description: 317
+
+dn: cn=Lotus Elise,ou=Automobiles,dc=nodomain
+objectClass: device
+cn: Lotus Elise
+description: 243
+
+dn: cn=Lotus 3-Eleven,ou=Automobiles,dc=nodomain
+objectClass: device
+cn: Lotus 3-Eleven
+description: 290
+
+dn: cn=Dodge Viper SRT-10,ou=Automobiles,dc=nodomain
+objectClass: device
+cn: Dodge Viper SRT-10
+description: 322
+
+dn: cn=Caparo T1,ou=Automobiles,dc=nodomain
+objectClass: device
+cn: Caparo T1
+description: 330

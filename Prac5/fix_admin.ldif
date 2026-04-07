@@ -1,0 +1,7 @@
+dn: olcDatabase={1}mdb,cn=config
+changetype: modify
+replace: olcRootDN
+olcRootDN: cn=admin,dc=nodomain
+-
+replace: olcRootPW
+olcRootPW: {SSHA}REPLACE_WITH_SLAPPASSWD_OUTPUT
